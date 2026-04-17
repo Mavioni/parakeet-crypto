@@ -1,0 +1,23 @@
+[package]
+name = "troika"
+description = "Troika sponge hash function — ternary-native cryptographic hashing (243/384-trit output)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+simd = ["ternary-backend/simd"]
+
+[dependencies]
+ternary-backend = { path = "../ternary-backend" }
+
+[dev-dependencies]
+criterion = { workspace = true }
+proptest = { workspace = true }
+
+[[bench]]
+name = "troika"
+harness = false

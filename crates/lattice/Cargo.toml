@@ -1,0 +1,26 @@
+[package]
+name = "lattice"
+description = "Ternary lattice-based post-quantum cryptography — NTRU KEM and ternary Dilithium signatures"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+simd = ["ternary-backend/simd"]
+
+[dependencies]
+ternary-backend = { path = "../ternary-backend" }
+troika = { path = "../troika" }
+rand = { workspace = true }
+zeroize = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+proptest = { workspace = true }
+
+[[bench]]
+name = "lattice"
+harness = false

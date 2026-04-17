@@ -1,0 +1,24 @@
+[package]
+name = "ternary-backend"
+description = "Hardware-abstracted ternary computation: TernaryBackend trait with portable and SIMD implementations"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+simd = []
+
+[dependencies]
+zeroize = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+proptest = { workspace = true }
+
+[[bench]]
+name = "backend"
+harness = false

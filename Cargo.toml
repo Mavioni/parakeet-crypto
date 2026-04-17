@@ -1,0 +1,22 @@
+[workspace]
+members = [
+    "crates/ternary-backend",
+    "crates/troika",
+    "crates/lattice",
+    "crates/parakeet-crypto",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0"
+repository = "https://github.com/Mavioni/parakeet-crypto"
+authors = ["Massimo Panella <mavioni@users.noreply.github.com>"]
+
+[workspace.dependencies]
+rand = "0.9"
+zeroize = { version = "1", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+criterion = { version = "0.5", features = ["html_reports"] }
+proptest = "1"

@@ -1,0 +1,17 @@
+[package]
+name = "parakeet-crypto"
+description = "Ternary-native cryptographic primitives — Troika hash, lattice post-quantum crypto, dual-mode backend"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+simd = ["ternary-backend/simd", "troika/simd", "lattice/simd"]
+
+[dependencies]
+ternary-backend = { path = "../ternary-backend" }
+troika = { path = "../troika" }
+lattice = { path = "../lattice" }
